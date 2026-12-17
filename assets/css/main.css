@@ -1,5 +1,6 @@
 :root {
 	font-family: "Averia Sans Libre", sans-serif;
+	color-scheme: only light; // Avoids automatic dark mode
 
 	--inkColor: hsla(0, 0%, 12%, 1);
 	--titleColor: hsla(360, 1%, 7%, 1);

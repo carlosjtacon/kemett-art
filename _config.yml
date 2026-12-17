@@ -26,4 +26,4 @@ defaults:
       layout: "post"
 
 exclude:
-  - "*readme.md"
+  - "*README.md"
