@@ -1,7 +1,9 @@
 :root {
 	font-family: "Averia Sans Libre", sans-serif;
 	color-scheme: only light; // Avoids automatic dark mode
+}
 
+html {
 	--inkColor: hsla(0, 0%, 12%, 1);
 	--titleColor: hsla(360, 1%, 7%, 1);
 	--backgroundColor: hsla(206, 20%, 84%, 1);
@@ -11,10 +13,6 @@
 	--disabledColor: hsla(0, 0%, 50%, 1);
 	--darkGrey: hsla(0, 0%, 37%, 1);
 
-	--patternColor: hsl(from var(--accentColor) h s calc(l - 2));
-}
-
-html {
 	/* pattern background */
 	background:
 		radial-gradient(100px at 100% 0, var(--accentColor) 6.25%, var(--patternColor) 6.3% 18.75%, var(--accentColor) 18.8% 31.25%, var(--patternColor) 31.3% 43.75%, var(--accentColor) 43.8% 56.25%, var(--patternColor) 56.3% 68.75%, #0000 0),
